@@ -217,9 +217,6 @@ catalogs:
     typescript:
       specifier: 7.0.2
       version: 7.0.2
-    vite:
-      specifier: 8.3.8
-      version: 8.3.8
   lint:
     eslint-plugin-regexp:
       specifier: 3.3.3
@@ -296,24 +293,6 @@ importers:
       typescript:
         specifier: catalog:dev
         version: 7.0.2
-
-  apps/example:
-    devDependencies:
-      '@smashercosmo/configs':
-        specifier: catalog:dev
-        version: 0.2.0(@types/node@26.6.6)(eslint-plugin-regexp@3.3.3(eslint@10.15.0(jiti@2.7.0)(supports-color@7.2.0)))(oxfmt@0.78.0(@astrojs/compiler-rs@0.5.3))(oxlint-tsgolint@7.0.2007)(oxlint@1.93.0(oxlint-tsgolint@7.0.2007))(typescript@7.0.2)
-      '@types/node':
-        specifier: catalog:types
-        version: 26.6.6
-      postcss-responsive-hints:
-        specifier: workspace:*
-        version: link:../../packages/postcss-responsive-hints
-      typescript:
-        specifier: catalog:dev
-        version: 7.0.2
-      vite:
-        specifier: catalog:dev
-        version: 8.3.8(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)
 
   packages/postcss-responsive-hints:
     devDependencies:
@@ -1659,8 +1638,8 @@ packages:
     resolution: {integrity: sha512-SL0cVuEdETEp7pN0FuZb01toc3vnODEfVUCooxG1SJN0yIirh7JMb9X9bvfCFf0vzzbT68RdbKDHYTiWy7a7iw==}
     engines: {node: '>=22'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crossws@0.3.5:
@@ -3872,7 +3851,7 @@ snapshots:
 
   cookie@2.0.2: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3997,7 +3976,7 @@ snapshots:
       '@humanwhocodes/retry': 0.4.3
       '@types/estree': 1.0.10
       ajv: 6.15.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@7.2.0)
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.2
